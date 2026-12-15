@@ -306,6 +306,15 @@ const imageManifest = {
     "Image/oneway/page4.png.webp",
     "Image/oneway/page5.png.webp"
   ],
+  "photonova": [
+    "Image/photonova/1.png.webp",
+    "Image/photonova/2.png.webp",
+    "Image/photonova/3.png.webp",
+    "Image/photonova/4.png.webp",
+    "Image/photonova/5.png.webp",
+    "Image/photonova/6.png.webp",
+    "Image/photonova/7.png.webp"
+  ],
   "printer": [
     "Image/printer/ comp1.png.webp",
     "Image/printer/clip1_3.mp4",

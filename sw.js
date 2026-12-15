@@ -1,7 +1,7 @@
 // command to reflush: 
 // python3 Scripts/optimizeImages.py
 //node Scripts/generateImageManifest.js
-const CACHE_NAME = 'ash33-static-v2';
+const CACHE_NAME = 'ash33-static-v3';
 const PRECACHE = [
   './',
   './index.html',
@@ -38,13 +38,24 @@ self.addEventListener('fetch', (event) => {
 
   event.respondWith((async () => {
     const cache = await caches.open(CACHE_NAME);
+
+    if (destination === 'image') {
+      try {
+        const response = await fetch(request, { cache: 'reload' });
+        if (response && response.ok) cache.put(request, response.clone());
+        return response;
+      } catch (err) {
+        const cached = await cache.match(request);
+        if (cached) return cached;
+        throw err;
+      }
+    }
+
     const cached = await cache.match(request);
     if (cached) return cached;
 
     const response = await fetch(request);
-    if (response && response.ok) {
-      cache.put(request, response.clone());
-    }
+    if (response && response.ok) cache.put(request, response.clone());
     return response;
   })());
 });

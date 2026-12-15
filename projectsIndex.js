@@ -11,6 +11,16 @@ const projects =[
         description:"Book design for performance artist Wen Zhang's thesis project. Imagining when time is a stack of images, they overlapped like the body, rotate and repeat itself. "
     },
     {
+        title:"余光未散之地 Where the Afterglow Lingers",
+        category:["Identity, Exhibition"],
+        folder: "photonova",
+        cover: "1.png",
+        time: "2026",
+        client: "for Photo N.O.V.A.",
+        team:"with Andrew Liu and Li Huang",
+        description:"Initiated by Project Wútopia and co-organized by zug press, Photo N.O.V.A. 视域计划 @photo.n.o.v.a is an international initiative dedicated to supporting emerging lens-based artists and exploring new possibilities for photographic contemporary art. The design and typography draw inspiration from the refractive and dispersive properties of light.",
+    },
+    {
         title:"Here for Now",
         category:["Web, Dev"],
         folder: "archive",

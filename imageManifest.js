@@ -247,7 +247,9 @@ const imageManifest = {
     "Image/bonnie'cigar/1.gif",
     "Image/bonnie'cigar/2.png.webp",
     "Image/bonnie'cigar/3.png.webp",
-    "Image/bonnie'cigar/4.png.webp"
+    "Image/bonnie'cigar/4_1.png.webp",
+    "Image/bonnie'cigar/4_2.png.webp",
+    "Image/bonnie'cigar/5.png.webp"
   ],
   "familyoffice": [
     "Image/familyoffice/1_cover.mp4",
